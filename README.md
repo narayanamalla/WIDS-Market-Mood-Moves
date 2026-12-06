@@ -63,7 +63,6 @@ Read the PDF first, then work through the notebook one cell at a time. Run the s
 | Stage | What it contributes | When |
 |---|---|---|
 | Python and library basics | Read, calculate, and visualise | Week 1 |
-| Data collection and cleaning | Prepare real prices and text | Introduced now; developed later |
 | Sentiment analysis | Score positive, negative, or neutral text | Week 2 |
 | Price trends and strategy rules | Turn features into a testable decision rule | Week 3 |
 | Backtesting and evaluation | Compare historical outcomes and benchmarks | Week 4 |
